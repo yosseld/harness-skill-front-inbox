@@ -1,0 +1,13 @@
+name: front-inbox
+version: 1.0.0
+description: Read and reply to conversations in Front shared inboxes
+author: Harness
+config:
+  - key: FRONT_API_TOKEN
+    description: "Front API token (from app.frontapp.com/settings/tools/api)"
+    required: true
+    secret: true
+  - key: FRONT_INBOX_ID
+    description: "Front Inbox ID to scope access (optional — leave blank for all inboxes)"
+    required: false
+    secret: false
